@@ -14,6 +14,9 @@ You can now configure image sizes for the OpenAI image generator via configurati
 * **Improved Startup Performance**  
 We've tweaked the startup of the application and improved startup speed by about 20%.
 
+* **Added support for Right To Left Languages**  
+Enabled Right to left support for the editor. You should now be able to use languages that use RTL format.s
+
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
 
