@@ -14,6 +14,9 @@ You can now configure image sizes for the OpenAI image generator via configurati
 * **Improved Startup Performance**  
 We've tweaked the startup of the application and improved startup speed by about 20%.
 
+* **Improved Large Document Performance**  
+There are a few improvements that should help with very large document performance when the preview is active. Previous gates that delay the preview refresh more with larger documents now fire correctly and avoid excessive slow preview refresh operation that stack. 
+
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
 
@@ -24,7 +27,7 @@ Fix regression bug when creating a new document (`ctrl-n`) focus didn't set into
 Fixed another regression where C# language prefixes other than  `csharp` where not highlighting the C# code in the editor. You can now use `cs` and `c#` as before again for fenced code blocks. Note that rendering of the markdown preview was never affected - this was only an issue in the editor.
 
 * **Fix: Add back support for `[[_TOC_]]` rendering**  
-Added back support for `[[_TOC_]]` rendering of table of contents. Now both `[TOC]` and `[[_TOC_]]` work for rendering a table of contents. Both values are used by various Markdown Parsers to act as placeholders for embedded Table of Contents placement. There's also a new config option that determines which of these two values is embedded from the Document Outline button.
+Added back support for `[[_TOC_]]` rendering of table of contents. Now both `[TOC]` and `[[_TOC_]]` work for rendering a table of contents. Both values are used by various Markdown Parsers to act as placeholders for embedded Table of Contents placement. There's also a new config option that determines which of these two values is embedded from the Document Outline button. ([#1301](https://github.com/RickStrahl/MarkdownMonster/issues/1301))
 
 * **Fix: Miscellaneous Editor Syntax Fixes**   
 Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering fixed. Nested escape sequences in marked up text now render more reliably. `<` block quote now renders as a separate color in the same way it did with the old ACE editor.
