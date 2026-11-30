@@ -2,7 +2,6 @@
 
 [![download](https://img.shields.io/badge/download-latest-blue.svg)](https://markdownmonster.west-wind.com/download) [![NuGet](https://img.shields.io/chocolatey/v/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![](https://img.shields.io/chocolatey/dt/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![upgrade](https://img.shields.io/badge/v4-upgrade-blue.svg)](https://markdownmonster.west-wind.com/purchase#upgrades)
 
-	
 ## 4.8 
 <small>not released yet</small>
 
@@ -12,6 +11,9 @@ Added more obvious toolbar icons to allow setting various common display modes: 
 * **AI Image Generator Custom Image Sizes**  
 You can now configure image sizes for the OpenAI image generator via configuration setting `ImageSizes[]` in the JSON configuration. Values are specified as `"1440x672"` and must be multiples of 16 up to a max size of `"3840x2160"`. You can also write in an image size and optionally add it to the `ImageSizes` configuration for reuse.
 
+* **Improved Startup Performance**  
+We've tweaked the startup of the application and improved startup speed by about 20%.
+
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
 
@@ -20,6 +22,12 @@ Fix regression bug when creating a new document (`ctrl-n`) focus didn't set into
 
 * **Fix: Fenced Code Block Language Aliases**  
 Fixed another regression where C# language prefixes other than  `csharp` where not highlighting the C# code in the editor. You can now use `cs` and `c#` as before again for fenced code blocks. Note that rendering of the markdown preview was never affected - this was only an issue in the editor.
+
+* **Fix: Add back support for `[[_TOC_]]` rendering**  
+Added back support for `[[_TOC_]]` rendering of table of contents. Now both `[TOC]` and `[[_TOC_]]` work for rendering a table of contents. Both values are used by various Markdown Parsers to act as placeholders for embedded Table of Contents placement. There's also a new config option that determines which of these two values is embedded from the Document Outline button.
+
+* **Fix: Miscellaneous Editor Syntax Fixes**   
+Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering fixed. Nested escape sequences in marked up text now render more reliably. `<` block quote now renders as a separate color in the same way it did with the old ACE editor.
 
 ## 4.7
 
