@@ -44,15 +44,11 @@ You can now set the width of the scrollbar in the editor via the `Editor.Scrollb
 
 * **Native `[TOC]` Table of Content Support via MarkDig**  
 We've modified the Document Outline bar to insert the standard `[TOC]` for a Markdown rendered Table of contents. MarkDig recently added native support for the `[TOC]` attribute in Markdown and we've removed our previous non-standard support for `[[_TOC_]]` that was used previously.     
-<span class="text-warning">*Potentially Breaking Change*</span>
 
 * **.NET 11 Runtime Update**  
 We've switched to the new version of the .NET Runtime on release of the new runtime version. The new runtime provides improved overall performance and startup speed and reduced working memory usage. In addition new async features in the runtime reduce binaries and improve our debugging process for tracking down tricky async issues in the future.
 
-### Breaking Changes
 
-* **Old custom `[[_TOC_]]` syntax for Table of Contents Generation has been discontinued**  
-If you have older documents that use the old `[[_TOC_]]` syntax for automatic Table of Contents generation replace it with common Markdown extension syntax of `[TOC]`. 
 
 ## 4.6
 <small>October 27th, 2026</small>
