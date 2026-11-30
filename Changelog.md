@@ -14,9 +14,6 @@ You can now configure image sizes for the OpenAI image generator via configurati
 * **Improved Startup Performance**  
 We've tweaked the startup of the application and improved startup speed by about 20%.
 
-* **Improved Large Document Performance**  
-There are a few improvements that should help with very large document performance when the preview is active. Previous gates that delay the preview refresh more with larger documents now fire correctly and avoid excessive slow preview refresh operation that stack. 
-
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
 
