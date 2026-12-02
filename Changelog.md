@@ -8,14 +8,19 @@
 * **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
 Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
 
-* **AI Image Generator Custom Image Sizes**  
-You can now configure image sizes for the OpenAI image generator via configuration setting `ImageSizes[]` in the JSON configuration. Values are specified as `"1440x672"` and must be multiples of 16 up to a max size of `"3840x2160"`. You can also write in an image size and optionally add it to the `ImageSizes` configuration for reuse.
+* **Added support for Right To Left Languages**  
+Enabled Right to left support for the editor. You should now be able to use languages that use RTL format.s
 
 * **Improved Startup Performance**  
 We've tweaked the startup of the application and improved startup speed by about 20%.
 
-* **Added support for Right To Left Languages**  
-Enabled Right to left support for the editor. You should now be able to use languages that use RTL format.s
+
+* **AI Image Generator Custom Image Sizes**  
+You can now configure image sizes for the OpenAI image generator via configuration setting `ImageSizes[]` in the JSON configuration. Values are specified as `"1440x672"` and must be multiples of 16 up to a max size of `"3840x2160"`. You can also write in an image size and optionally add it to the `ImageSizes` configuration for reuse.
+
+* **AI Image Generator Improvements**  
+Added a number of feature to manage images better with the AI Image generator. You can now favorite images and delete images from the recent images strip. You can now copy and save reference images added to a prompt.
+
 
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
