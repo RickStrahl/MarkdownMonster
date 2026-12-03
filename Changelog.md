@@ -3,7 +3,7 @@
 [![download](https://img.shields.io/badge/download-latest-blue.svg)](https://markdownmonster.west-wind.com/download) [![NuGet](https://img.shields.io/chocolatey/v/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![](https://img.shields.io/chocolatey/dt/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![upgrade](https://img.shields.io/badge/v4-upgrade-blue.svg)](https://markdownmonster.west-wind.com/purchase#upgrades)
 
 ## 4.8 
-<small>not released yet</small>
+<small>December 2nd, 2026</small>
 
 * **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
 Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
