@@ -2,6 +2,16 @@
 
 [![download](https://img.shields.io/badge/download-latest-blue.svg)](https://markdownmonster.west-wind.com/download) [![NuGet](https://img.shields.io/chocolatey/v/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![](https://img.shields.io/chocolatey/dt/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![upgrade](https://img.shields.io/badge/v4-upgrade-blue.svg)](https://markdownmonster.west-wind.com/purchase#upgrades)
 
+
+## 4.9
+<small>not released yet</small>
+
+* **Changed: Drag and Drop from Folder Browser and Document Outline now drops at Drop Location**  
+Previously dragging files or links from the Folder Browser or Document Outline would only drop at the current cursor location. We've fixed the behavior to now drop at the location of the drop in the editor.
+
+* **Changed: Document Outline Selection Handling**  
+Changed the way that document outline clicks are handled. Single clicks select the location as before, but focus is now set into the editor. Double-click selects the editor location as before, but sets focus to the selected Document Outline item to allow keyboard navigation. So: single clicks for editing, double click for keyboard navigation in the Document Outline.
+
 ## 4.8 
 <small>December 2nd, 2026</small>
 
@@ -22,9 +32,6 @@ Added a number of feature to manage images better with the AI Image generator. Y
 
 * **Miscellaneous Editor Syntax Updates**   
 Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering fixed. Nested escape sequences in marked up text now render more reliably. `<` block quote now renders as a separate color in the same way it did with the old ACE editor.
-
-* **Changed: Document Outline Selection Handling**  
-Changed the way that document outline clicks are handled. Single clicks select the location as before, but focus is now set into the editor. Double-click selects the editor location as before, but sets focus to the selected Document Outline item to allow keyboard navigation. So: single clicks for editing, double click for keyboard navigation in the Document Outline.
 
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
