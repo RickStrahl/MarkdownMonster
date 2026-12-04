@@ -14,13 +14,17 @@ Enabled Right to left support for the editor. You should now be able to use lang
 * **Improved Startup Performance**  
 We've tweaked the startup of the application and improved startup speed by about 20%.
 
-
 * **AI Image Generator Custom Image Sizes**  
 You can now configure image sizes for the OpenAI image generator via configuration setting `ImageSizes[]` in the JSON configuration. Values are specified as `"1440x672"` and must be multiples of 16 up to a max size of `"3840x2160"`. You can also write in an image size and optionally add it to the `ImageSizes` configuration for reuse.
 
 * **AI Image Generator Improvements**  
 Added a number of feature to manage images better with the AI Image generator. You can now favorite images and delete images from the recent images strip. You can now copy and save reference images added to a prompt.
 
+* **Miscellaneous Editor Syntax Updates**   
+Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering fixed. Nested escape sequences in marked up text now render more reliably. `<` block quote now renders as a separate color in the same way it did with the old ACE editor.
+
+* **Changed: Document Outline Selection Handling**  
+Changed the way that document outline clicks are handled. Single clicks select the location as before, but focus is now set into the editor. Double-click selects the editor location as before, but sets focus to the selected Document Outline item to allow keyboard navigation. So: single clicks for editing, double click for keyboard navigation in the Document Outline.
 
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
@@ -34,9 +38,6 @@ Fixed another regression where C# language prefixes other than  `csharp` where n
 * **Fix: Add back support for `[[_TOC_]]` rendering**  
 Added back support for `[[_TOC_]]` rendering of table of contents. Now both `[TOC]` and `[[_TOC_]]` work for rendering a table of contents. Both values are used by various Markdown Parsers to act as placeholders for embedded Table of Contents placement. There's also a new config option that determines which of these two values is embedded from the Document Outline button. ([#1301](https://github.com/RickStrahl/MarkdownMonster/issues/1301))
 
-* **Fix: Miscellaneous Editor Syntax Fixes**   
-Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering fixed. Nested escape sequences in marked up text now render more reliably. `<` block quote now renders as a separate color in the same way it did with the old ACE editor.
-
 ## 4.7
 
 <small>November 20th, 2026</small>
@@ -47,8 +48,8 @@ When creating a new, empty table using the Table Editor, the editor now pops up 
 * **Editor.ScrollbarSize Setting**  
 You can now set the width of the scrollbar in the editor via the `Editor.ScrollbarSize` setting or **Scrollbar Size** in the Settings dialog. The default has also been widened slightly to avoid scrollbar hanging when scrolling due to focus loss of the editor on the right when effectively moving focus outside of the editor. 
 
-* **Native `[TOC]` Table of Content Support via MarkDig**  
-We've modified the Document Outline bar to insert the standard `[TOC]` for a Markdown rendered Table of contents. MarkDig recently added native support for the `[TOC]` attribute in Markdown and we've removed our previous non-standard support for `[[_TOC_]]` that was used previously.     
+* **`[TOC]` Table of Content Support via MarkDig**  
+We've modified the Document Outline bar to insert `[TOC]` for a Markdown rendered Table of contents. MarkDig recently added native support for the `[TOC]` attribute in Markdown and we've removed our previous non-standard support for `[[_TOC_]]` that was used previously.     
 
 * **.NET 11 Runtime Update**  
 We've switched to the new version of the .NET Runtime on release of the new runtime version. The new runtime provides improved overall performance and startup speed and reduced working memory usage. In addition new async features in the runtime reduce binaries and improve our debugging process for tracking down tricky async issues in the future.
