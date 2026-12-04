@@ -38,6 +38,9 @@ Fixed another regression where C# language prefixes other than  `csharp` where n
 * **Fix: Add back support for `[[_TOC_]]` rendering**  
 Added back support for `[[_TOC_]]` rendering of table of contents. Now both `[TOC]` and `[[_TOC_]]` work for rendering a table of contents. Both values are used by various Markdown Parsers to act as placeholders for embedded Table of Contents placement. There's also a new config option that determines which of these two values is embedded from the Document Outline button. ([#1301](https://github.com/RickStrahl/MarkdownMonster/issues/1301))
 
+* **Fix: Miscellaneous Editor Syntax Fixes**   
+Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering fixed. Nested escape sequences in marked up text now render more reliably. `<` block quote now renders as a separate color in the same way it did with the old ACE editor.
+
 ## 4.7
 
 <small>November 20th, 2026</small>
