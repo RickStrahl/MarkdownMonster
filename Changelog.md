@@ -3,11 +3,23 @@
 [![download](https://img.shields.io/badge/download-latest-blue.svg)](https://markdownmonster.west-wind.com/download) [![NuGet](https://img.shields.io/chocolatey/v/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![](https://img.shields.io/chocolatey/dt/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![upgrade](https://img.shields.io/badge/v4-upgrade-blue.svg)](https://markdownmonster.west-wind.com/purchase#upgrades)
 
 
-## 4.8.10
+## 5.0
 <small>pre-release</small>
 
 * **Add Support for Multi-Pane Editing**  
 You can now drag tabs into a multiple panes for side by side or vertical stack editing. Each new pane  can contain multiple tabs. A single preview is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open side by side for copying and comparison.
+
+* **Improved Startup Performance**  
+We've tweaked the startup of the application and improved startup speed by about 30%.
+
+* **New Tab Manager for more Efficient Rendering**  
+We've replaced the internal Tab manager for more efficient document activation which results in faster initial start up time and document switching. Also cleaner tabs and smoother tab operations.
+
+* **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
+Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
+
+* **Added support for Right To Left Languages**  
+Enabled Right to left support for the editor. You should now be able to use languages that use RTL formats.
 
 * **Changed: Drag and Drop from Folder Browser and Document Outline now drops at Drop Location**  
 Previously dragging files or links from the Folder Browser or Document Outline would only drop at the current cursor location. We've fixed the behavior to now drop at the location of the drop in the editor.
@@ -15,17 +27,8 @@ Previously dragging files or links from the Folder Browser or Document Outline w
 * **Changed: Document Outline Selection Handling**  
 Changed the way that document outline clicks are handled. Single clicks select the location as before, but focus is now set into the editor. Double-click selects the editor location as before, but sets focus to the selected Document Outline item to allow keyboard navigation. So: single clicks for editing, double click for keyboard navigation in the Document Outline.
 
-## 4.8 
+## 4.8
 <small>December 2nd, 2026</small>
-
-* **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
-Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
-
-* **Added support for Right To Left Languages**  
-Enabled Right to left support for the editor. You should now be able to use languages that use RTL format.s
-
-* **Improved Startup Performance**  
-We've tweaked the startup of the application and improved startup speed by about 20%.
 
 * **AI Image Generator Custom Image Sizes**  
 You can now configure image sizes for the OpenAI image generator via configuration setting `ImageSizes[]` in the JSON configuration. Values are specified as `"1440x672"` and must be multiples of 16 up to a max size of `"3840x2160"`. You can also write in an image size and optionally add it to the `ImageSizes` configuration for reuse.

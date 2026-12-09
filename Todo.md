@@ -1,6 +1,8 @@
 ### Bugs and Needed Features
+* [ ] Scrollbar scrolling stutters/stops when spell checking fires (Regression)
+* [ ] Preview Zoom with multiple panes needs to overtake all panes
+
 * [ ] Open as Diff breaks when opening an Untitled document
-* [x] Tweak VS Code Dark Color Theme
 * [ ] Check into Markdown nested coloring issues in Markdown syntax files
 * [ ] WordPress oAuth Vulnerability (oAuth Token)
 
