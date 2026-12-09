@@ -36,7 +36,7 @@ Changed the way that document outline clicks are handled. Single clicks select t
 As of v5 we're dropping the Chocolatey Portable Build. Portable builds will still be available for download from the Web site. All West Wind distributed installs on package managers will be full installs. The Portable Install is still available for download from Web site download page.
 
 ## 4.8
-<small>December 2nd, 2026</small>
+<small>November 28th, 2026</small>
 
 * **AI Image Generator Custom Image Sizes**  
 You can now configure image sizes for the OpenAI image generator via configuration setting `ImageSizes[]` in the JSON configuration. Values are specified as `"1440x672"` and must be multiples of 16 up to a max size of `"3840x2160"`. You can also write in an image size and optionally add it to the `ImageSizes` configuration for reuse.
