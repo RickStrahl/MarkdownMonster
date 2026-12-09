@@ -6,6 +6,8 @@
 ## 5.0
 <small>pre-release</small>
 
+<small>*pre-release builds of v5.0 will accept v4 licenses until the RTM version is officially released. v4.0 versions can upgrade for free if purchased after December 1st, 2025*</small>
+
 * **Add Support for Multi-Pane Editing**  
 You can now drag tabs into a multiple panes for side by side or vertical stack editing. You can also pull editor panes onto the desktop as a new window. Each new pane can contain multiple tabs. A single preview in the main window is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open, side by side for copying and comparison of text.
 
