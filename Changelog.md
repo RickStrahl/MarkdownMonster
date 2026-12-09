@@ -18,6 +18,9 @@ The new tab rendering has improved startup speed and air-space handling resultin
 * **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
 Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
 
+* **New Table Creation Interface**  
+When creating a new, empty table using the Table Editor, the editor now pops up a small dialog to let you 'draw' the *table shape* by setting the number of rows and columns via a quick selection grid. It's a quick way to set up columns (and rows) more quickly than manually adding them via shortcuts (`alt-shift-left` and `alt-shift-right`) or context menu one at a time.
+
 * **Added support for Right To Left Languages**  
 Enabled Right to left support for the editor. You should now be able to use languages that use RTL formats.
 
@@ -26,6 +29,9 @@ Previously dragging files or links from the Folder Browser or Document Outline w
 
 * **Changed: Document Outline Selection Handling**  
 Changed the way that document outline clicks are handled. Single clicks select the location as before, but focus is now set into the editor. Double-click selects the editor location as before, but sets focus to the selected Document Outline item to allow keyboard navigation. So: single clicks for editing, double click for keyboard navigation in the Document Outline.
+
+* **Dropping Updates to the Chocolatey Portable Build**  
+As of v5 we're dropping the Chocolatey Portable Build. Portable builds will still be available for download from the Web site. All West Wind distributed installs on package managers will be full installs. The Portable Install is still available for download from Web site download page.
 
 ## 4.8
 <small>December 2nd, 2026</small>
@@ -57,9 +63,6 @@ Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering
 ## 4.7
 
 <small>November 20th, 2026</small>
-
-* **New Table Creation Interface**  
-When creating a new, empty table using the Table Editor, the editor now pops up a small dialog to let you 'draw' the *table shape* by setting the number of rows and columns via a quick selection grid. It's a quick way to set up columns (and rows) more quickly than manually adding them via shortcuts (`alt-shift-left` and `alt-shift-right`) or context menu one at a time.
 
 * **Editor.ScrollbarSize Setting**  
 You can now set the width of the scrollbar in the editor via the `Editor.ScrollbarSize` setting or **Scrollbar Size** in the Settings dialog. The default has also been widened slightly to avoid scrollbar hanging when scrolling due to focus loss of the editor on the right when effectively moving focus outside of the editor. 
