@@ -7,13 +7,13 @@
 <small>pre-release</small>
 
 * **Add Support for Multi-Pane Editing**  
-You can now drag tabs into a multiple panes for side by side or vertical stack editing. Each new pane  can contain multiple tabs. A single preview is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open side by side for copying and comparison.
-
-* **Improved Startup Performance**  
-We've tweaked the startup of the application and improved startup speed by about 30%.
+You can now drag tabs into a multiple panes for side by side or vertical stack editing. You can also pull editor panes onto the desktop as a new window. Each new pane can contain multiple tabs. A single preview in the main window is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open, side by side for copying and comparison of text.
 
 * **New Tab Manager for more Efficient Rendering**  
 We've replaced the internal Tab manager for more efficient document activation which results in faster initial start up time and document switching. Also cleaner tabs and smoother tab operations.
+
+* **Improved Startup Performance**  
+The new tab rendering has improved startup speed and air-space handling resulting in much better startup and document switching performance especially on first document rendering. Startup performance has improved by over 30% and is considerably smoother.
 
 * **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
 Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
