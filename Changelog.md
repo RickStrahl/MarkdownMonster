@@ -436,7 +436,7 @@ Fix menu link and commands for activating various sidebar panels. Fixed regressi
 Fix a regression bug for files opened out of a folder via relative path not resolving properly.
 
 * **Fix: Startup Line Numbers off by One**  
-Fixed issue where the line number on recent documents was one line short of the actual previous line number. Also changed the internal goto line behavior to not scroll but just set to avoid the occasional jumping cursor related to manual line movement.
+Fixed issue where the line number on recent documents was one line short of the actual previous line number. Also changed the internal go to line behavior to not scroll but just set to avoid the occasional jumping cursor related to manual line movement.
 
 * **Fix: Blank Editor Document on Startup**  
 Fixed issue where occasionally an document would load with no content especially when many documents were opened on startup. ([#1216](https://github.com/RickStrahl/MarkdownMonster/issues/1216))
@@ -470,7 +470,7 @@ You can now specify one of Mermaid's default display themes in the MM configurat
 Azure DevOps uses slightly different Mermaid syntax than GitHub and most other Markdown environments by using `:::mermaid` instead of `` ```mermaid``. The AOD syntax now works for mermaid diagrams as well.
 
 * **Add support UseSoftlineBreakAsHardlineBreak**  
-Add option to toggle soft linebreak behavior for linebreaks in existing files. If true this flag renders soft line breaks as hard line breaks in the Previewer. By default soft line breaks that don't use explicit Markdown formatting (ie. two spaces or `\`) are rendered as a space. With this option on these are rendered as hard line breaks (`<br/>`). ([#1200](https://github.com/RickStrahl/MarkdownMonster/issues/1200))
+Add option to toggle soft line break behavior for line breaks in existing files. If true this flag renders soft line breaks as hard line breaks in the Previewer. By default soft line breaks that don't use explicit Markdown formatting (ie. two spaces or `\`) are rendered as a space. With this option on these are rendered as hard line breaks (`<br/>`). ([#1200](https://github.com/RickStrahl/MarkdownMonster/issues/1200))
 
 * **gpt-image-1 Model Support for AI Image generation**  
 Added support for the newer gpt-based OpenAI image models which allow for richer prompt evaluation and more details to be included and rendered in images. You can dynamically switch between `dall-e-3` and `gpt-image-1` models with appropriate settings exposed for each.  
@@ -530,8 +530,8 @@ Added DeepSeek AI connection default for using the DeepSeek AI for various AI op
 * **Favorites now Highlight Missing Files**  
 If you have files or folders stored in your favorites, resources that are missing are now flagged so you can easily see that there's a problem and so you can edit and fix the favorite quickly. 
 
-* **Better Mousewheel & Touchpad Scrolling**  
-Added better support for adjusting scroll speed both in the editor and the various sidebar lists like the Folder Browser, Document View and Link Checker. You can now set the `Editor.ScrollSpeed` and `FolderBrowser.ListScrollSpeed` settings to scroll behavior. The default WPF behavior was very unfriendly to touchpad operation as it was too fast. The new default uses explicit scroll speed for the lists that makes them work better with touchpads and sensitive clutchless scrollwheels, and allows for explicit adjustment.
+* **Better Mouse Wheel & Touch Pad Scrolling**  
+Added better support for adjusting scroll speed both in the editor and the various sidebar lists like the Folder Browser, Document View and Link Checker. You can now set the `Editor.ScrollSpeed` and `FolderBrowser.ListScrollSpeed` settings to scroll behavior. The default WPF behavior was very unfriendly to touchpad operation as it was too fast. The new default uses explicit scroll speed for the lists that makes them work better with touch pads and sensitive clutchless scroll wheels, and allows for explicit adjustment.
 
 
 * **Open in External Editor**  
@@ -540,7 +540,7 @@ Added a **Open in External Editor** editor option the tab, editor and file brows
 
 * **Installer completely clears Install Folder on Updates**  
 The installer now completely nukes the Markdown Monster install folder to ensure that any old left over files are cleared out. Previously it was possible that - especially across many version updates - there could be left over files that would interfere with versioning. Now every install starts from a clean slate.   
-*Note: this affects only the Installation folder, which does not and should not contain any updatable files.* 
+*Note: this affects only the Installation folder, which does not and should not contain any uneatable files.* 
 * **Syntax Support: Lua and LaTex**  
 Add explicit support for Lua and Latex both in the editor and the previewer for syntax highlighting.
 
@@ -651,7 +651,7 @@ Markdown Monster has had support for running on Arm for some time, but in this u
 Configuration file paths now support ~ and Environment variables for paths and files saved automatically adjust the user path to ~ paths when saving in the user path. This should improve the ability to use configuration files across multiple machines using shared folders like Dropbox/OneDrive/iCloud etc.
 
 * **Hide Hidden Files in Default Folder Browser View**  
-Hidden files on disk are now hidden  in the Folder Browser by default, unless you explictly use the **Show All** option to view files. Show All shows all files including hidden files as well as filtered folders and file extensions.
+Hidden files on disk are now hidden  in the Folder Browser by default, unless you explicitly use the **Show All** option to view files. Show All shows all files including hidden files as well as filtered folders and file extensions.
 
 * **Html Output now generates `<title>` Tag**  
 A title tag is now generated into all rendered Markdown, which effects both the preview and exported HTML documents. It also allows the PDF generator to automatically pull the title out for headers.
@@ -767,7 +767,7 @@ Any of the links in the Embed YouTube Videos dialog browser now navigate in the 
 Fix the **Use Theirs** option that reloads the document from disk, if you try to save and the file has been externally changed. You get options to **Use Yours**, **Use Theirs** and **Compare** which brings up your configured Diff editor to chose individual changes. ([#1099](https://github.com/RickStrahl/MarkdownMonster/issues/1099))
 
 * **Fix: Add Reload Editor Context Menu Option to force document to reload**  
-This functionality existed previously, but there was no indication this was available. We've also removed the various 'window' context menu options when the window height is <1100 pixels to avoid too menu menu choices that overflow the screen. If window is big the larger menu still displays. ([#1099](https://github.com/RickStrahl/MarkdownMonster/issues/1099))
+This functionality existed previously, but there was no indication this was available. We've also removed the various 'window' context menu options when the window height is \< 1100 pixels to avoid too menu menu choices that overflow the screen. If window is big the larger menu still displays. ([#1099](https://github.com/RickStrahl/MarkdownMonster/issues/1099))
 
 * **Fix: Check Integrity of JSON before saving MarkdownMonster.json config file**  
 Before saving a potentially invalid JSON file, if editing `MarkdownMonster.json` configuration file manually in the MM editor, the file is now checked for validity first. If the JSON is invalid a status error message is displayed and the file is not saved.   
@@ -858,7 +858,7 @@ Fix slow startup and UI lockup when loading the AI Image Generator with a lot of
 Fix issue with built-in DocFx include/code embedding directives (`[!include]` and `[!code-lang]`) which were failing if multiple directives were used on the same page.
 
 * **Fix: Preview Render Bug When # (and others) Character in Base Path**  
-Fix issue with a number of extended characters that are legal for local file names, but not legal in URLs. Due to the way browsers parse URLs this is 'partial' url encoding so a custom encoding scheme is used. [ #1068](https://github.com/RickStrahl/MarkdownMonster/issues/1068)
+Fix issue with a number of extended characters that are legal for local file names, but not legal in URLs. Due to the way browsers parse URLs this is 'partial' Url encoding so a custom encoding scheme is used. [ #1068](https://github.com/RickStrahl/MarkdownMonster/issues/1068)
 
 * **Fix: Non-existant .md File Navigation in Previewer**  
 Fix Previewer so that when navigating a non-existent Markdown file no navigation (to an error page before) occurs and a statusbar error is displayed pointing at the missing expanded filename.
@@ -913,7 +913,7 @@ You can now add external programs to launch for active document in the editor or
 With wider support of Mermaid in various rendering platforms including GitHub, Mermaid rendering is now enabled by default. There's still a Setting flag that can be used to turn checking for Mermaid code on and off which can improve load and render speed very slightly when `false`. *Note: If you're updating a previous version, your current setting will not change so if it was set at default of `false` it'll continue to stay that way and have to be manually enabled. You can use Tools|Settings|Mermaid to set this value.*
 
 * **Update ACE Editor to current version**   
-It's been a while since the last synced to Ace Editor updates and it looks like there are a number of improvements and updates to the Markdown syntax. Also added a few additional updates to the csharp syntax.
+It's been a while since the last synced to Ace Editor updates and it looks like there are a number of improvements and updates to the Markdown syntax. Also added a few additional updates to the CSharp syntax.
 
 * **Preview Zoom Sticky across Tabs**  
 Preview Zoom previously only worked on the active Preview tab and would not stick around if a new tab was activated or even when navigating back to the same tab. Now applying a zoom level (via Ctrl-Mousewheel or `ctrl-+` and `ctrl+-`) is applied to **all preview tabs** and remains sticky for the entire session.
