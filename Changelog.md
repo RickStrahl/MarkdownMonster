@@ -6,7 +6,7 @@
 ## 5.0
 <small>pre-release</small>
 
-<small>*pre-release builds of v5.0 will accept v4.x licenses until the RTM version is officially released. v4.0 versions [can upgrade](https://markdownmonster.west-wind.com/purchase#upgrades) for free if purchased on or after December 1st, 2025* or reduced upgrade pricing is available for any previous licensees.</small>
+<small>*pre-release builds of v5.0 accept v4.x licenses until the RTM version is officially released. v4.0 versions [can upgrade](https://markdownmonster.west-wind.com/purchase#upgrades) for free if purchased on or after December 1st, 2025, or reduced upgrade pricing is available for any previous version licensed users.*</small>
 
 * **Add Support for Multi-Pane Editing**  
 You can now drag tabs into a multiple panes for side by side or vertical stack editing. You can also pull editor panes onto the desktop as a new window. Each new pane can contain multiple tabs. A single preview in the main window is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open, side by side for copying and comparison of text.
@@ -25,6 +25,12 @@ When creating a new, empty table using the Table Editor, the editor now pops up 
 
 * **Added support for Right To Left Languages**  
 Enabled Right to left support for the editor. You should now be able to use languages that use RTL formats.
+
+* **Greatly improved Spell Checking**  
+Spell checking errors now show closer to real time while typing, and you can see all spell checking errors marked scrollbar. Spellchecking performance is improved providing in turn improved typing speed especially for larger documents.
+
+* **Option to disabled Auto-Selection for Words**  
+Added an `editor.highlightWordSelection` option in the MM configuration that determines how word highlighting works. By default if you click into a word with the mouse, all matches of that word are highlighted (but not selected) in the document.
 
 * **Changed: Drag and Drop from Folder Browser and Document Outline now drops at Drop Location**  
 Previously dragging files or links from the Folder Browser or Document Outline would only drop at the current cursor location. We've fixed the behavior to now drop at the location of the drop in the editor.
@@ -116,7 +122,7 @@ Fix drag and drop from the **Favorites Sidebar** to behave in the same fashion a
 [#1291](https://github.com/RickStrahl/MarkdownMonster/issues/1291))
 
 * **Fix: AI Summarize Dialog Clipboard Output**  
-Fix issue with the AI Summary window not properly assigning the ResultText when the prompt result arrives. Previously the result displayed in the editorl, but you couldn't copy or embed the content.
+Fix issue with the AI Summary window not properly assigning the ResultText when the prompt result arrives. Previously the result displayed in the editor, but you couldn't copy or embed the content.
 
 * **Fix: Link Checker doesn't resolve Document Relative Links**  
 Fix issue where the link checker failed to resolve valid document relative links as success, when there's a document root path marker file (ie. `.markdownmonster` or similar) is present. ([#1296](https://github.com/RickStrahl/MarkdownMonster/issues/1296))
@@ -955,7 +961,7 @@ This unfortunate change is due to requirements of the WebView component and Chro
 Added two `mmcli` commands to allow enable/disable Windows Long Path support. Two commands are `enable-windows-longpaths` and `disable-windows-longpaths`.
 
 * **Fix: Opening folders from the Command Line in Folder Browser**  
-Fixed issue When using the Commandline syntax (ie. `mm .` or `mm c:\temp`) to open folders which open in the folder browser. Folder often would or start loading and 'get stuck'. Fixed via slightly delayed load and async updates.
+Fixed issue When using the Command line syntax (ie. `mm .` or `mm c:\temp`) to open folders which open in the folder browser. Folder often would or start loading and 'get stuck'. Fixed via slightly delayed load and async updates.
 
 * **Fix: High DPI Scaling for Editor Pane**  
 Fix issue where large DPI zoom levels were over adjusting the size of the editor pane's font size.
@@ -970,7 +976,7 @@ Fix issue where navigating to other documents from within presentation mode woul
 Fix issue with Folder Browser context menu not closing. Fixed. ([#1036](https://github.com/RickStrahl/MarkdownMonster/issues/1036))
 
 * **Fix: Slow Git Window Activation on large Git Repos**  
-When accessing large Git repos first load of the Git dialog was very slow. Reduced reptitive status look up and added an async wrapper to initial status retrieval. Fixed.
+When accessing large Git repos first load of the Git dialog was very slow. Reduced repetitive status look up and added an async wrapper to initial status retrieval. Fixed.
 
 * **Fix: Mermaid Rendering to use new Markup Syntax**  
 Mermaid recently switched its default rendering syntax from using `<div>` tags to `<pre>` tags. Oddly some charts still worked, while others were failing only working with `<pre>` tags. We now use `<pre>` tag translation of **``` mermaid** directives.
