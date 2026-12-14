@@ -32,8 +32,8 @@ When creating a new, empty table using the Table Editor, the editor now pops up 
 * **Added support for Right To Left Languages**  
 Enabled Right to left support for the editor. You should now be able to use languages that use RTL formats.
 
-* **Greatly improved Spell Checking**  
-Spell checking errors now show closer to real time while typing, and you can see all spell checking errors marked scrollbar. Spellchecking performance is improved providing in turn improved typing speed especially for larger documents.
+* **Improved Spell Checking Display**  
+Spell checking errors now show closer to real time while typing, and you can see all spell checking errors in the document marked in the scrollbar (as yellow ticks). Spellchecking performance is improved providing in turn improved typing speed especially for larger documents. Spell error navigation via keyboard (F7 and Shift-F7) and makes it easy to run through all erro
 
 * **Collapsible Headers in Document Outline**  
 Each header section in the Document Outline is now collapsible to make it easier to view large documents with many sections. You can also collapse all, and expand all. ([#1295](https://github.com/RickStrahl/MarkdownMonster/issues/1295))
