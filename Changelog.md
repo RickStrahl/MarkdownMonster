@@ -23,7 +23,6 @@ When you're viewing Markdown file that has no changes since saving or opening la
 * **Diff View Inline or Side by Side Toggle**  
 Diff View now supports displaying either inline or side by side views. There's a new option in global settings `Editor.DiffViewMode` and a toggle menu option for *Side By Side Diff View* on the View menu when the Diff Viewer is active.
 
-
 * **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
 Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
 
@@ -35,6 +34,12 @@ Enabled Right to left support for the editor. You should now be able to use lang
 
 * **Greatly improved Spell Checking**  
 Spell checking errors now show closer to real time while typing, and you can see all spell checking errors marked scrollbar. Spellchecking performance is improved providing in turn improved typing speed especially for larger documents.
+
+* **Collapsible Headers in Document Outline**  
+Each header section in the Document Outline is now collapsible to make it easier to view large documents with many sections. You can also collapse all, and expand all. ([#1295](https://github.com/RickStrahl/MarkdownMonster/issues/1295))
+
+* **Document Outline Context Menu now shows active ID**  
+The document outline now shows the id when using the context menu, so you can at a glance see the generated Id value. This is in addition to the link insertion and copy options on the menu. The ToolTip hovering over the document header item also shows the id and header level.
 
 * **Option to disabled Auto-Selection for Words**  
 Added an `editor.highlightWordSelection` option in the MM configuration that determines how word highlighting works. By default if you click into a word with the mouse, all matches of that word are highlighted (but not selected) in the document.
@@ -88,16 +93,8 @@ We've modified the Document Outline bar to insert `[TOC]` for a Markdown rendere
 * **.NET 11 Runtime Update**  
 We've switched to the new version of the .NET Runtime on release of the new runtime version. The new runtime provides improved overall performance and startup speed and reduced working memory usage. In addition new async features in the runtime reduce binaries and improve our debugging process for tracking down tricky async issues in the future.
 
-
-
 ## 4.6
 <small>October 27th, 2026</small>
-
-* **Collapsible Headers in Document Outline**  
-Each header section in the Document Outline is now collapsible to make it easier to view large documents with many sections. You can also collapse all, and expand all. ([#1295](https://github.com/RickStrahl/MarkdownMonster/issues/1295))
-
-* **Document Outline Context Menu now shows active ID**  
-The document outline now shows the id when using the context menu, so you can at a glance see the generated Id value. This is in addition to the link insertion and copy options on the menu. The ToolTip hovering over the document header item also shows the id and header level.
 
 * **Diff Editor Improvements**  
 v4.5 introduced the Diff editor. In this release we've added more natural context menu behavior for accepting or reverting changes for each change block, or the entire document. Right click on any change block in a Diff document to see the options.
