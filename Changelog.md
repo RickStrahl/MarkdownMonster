@@ -9,13 +9,20 @@
 <small>*pre-release builds of v5.0 accept v4.x licenses until the RTM version is officially released. v4.0 versions [can upgrade](https://markdownmonster.west-wind.com/purchase#upgrades) for free if purchased on or after December 1st, 2025, or reduced upgrade pricing is available for any previous version licensed users.*</small>
 
 * **Add Support for Multi-Pane Editing**  
-You can now drag tabs into a multiple panes for side by side or vertical stack editing. You can also pull editor panes onto the desktop as a new window. Each new pane can contain multiple tabs. A single preview in the main window is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open, side by side for copying and comparison of text.
+You can now drag tabs into a multiple panes for side by side or vertical stack editing. You can also pull editor panes onto the desktop as a new window. Each new pane can contain multiple tabs. A single preview in the main window is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open, side by side for comparing and copying  of text between documents.
 
 * **New Tab Manager for more Efficient Rendering**  
 We've replaced the internal Tab manager for more efficient document activation which results in faster initial start up time and document switching. Also cleaner tabs and smoother tab operations.
 
 * **Improved Startup Performance**  
 The new tab rendering has improved startup speed and air-space handling resulting in much better startup and document switching performance especially on first document rendering. Startup performance has improved by over 30% and is considerably smoother.
+
+* **Live Diff Viewer Updates when Files Change Externally**  
+When you're viewing Markdown file that has no changes since saving or opening last, you now see changes that are made externally to the file in Diff View mode. Changes are highlighted in the editor and as changes are coming the Diff view dynamically changes. If working with a document that has changes, the document switches to the Diff view before saving and then presents the dialog to choose which version to use or to return to the editor in Diff mode at which point you can make changes or selectively accept and reject individual changes.
+
+* **Diff View Inline or Side by Side Toggle**  
+Diff View now supports displaying either inline or side by side views. There's a new option in global settings `Editor.DiffViewMode` and a toggle menu option for *Side By Side Diff View* on the View menu when the Diff Viewer is active.
+
 
 * **Added Explicit View Toolbar for Edit/Split/Preview Modes**  
 Added more obvious toolbar icons to allow setting various common display modes: Split View, Editor View and Preview modes. The toolbar buttons make it easier to quickly jump between these modes. The Control Box options are also still available and allow additional options for external previewer, presentation mode etc.
