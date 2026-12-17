@@ -43,8 +43,8 @@ Each header section in the Document Outline is now collapsible to make it easier
 * **Document Outline Context Menu now shows active ID**  
 The document outline now shows the id when using the context menu, so you can at a glance see the generated Id value. This is in addition to the link insertion and copy options on the menu. The ToolTip hovering over the document header item also shows the id and header level.
 
-* **Option to disabled Auto-Selection for Words**  
-Added an `editor.highlightWordSelection` option in the MM configuration that determines how word highlighting works. By default if you click into a word with the mouse, all matches of that word are highlighted (but not selected) in the document.
+* **Option to disable Auto-Selection for Words**  
+Added an `editor.highlightWordSelection` option in the MM configuration that determines how word highlighting works. By default if you click into a word with the mouse, all matches of that word are highlighted (but not selected) in the document. This is common behavior in many editors and very useful for code, but it can be distracting in a text only editor as there can be many word matches. Now there's an option to disable this feature.
 
 * **Changed: Drag and Drop from Folder Browser and Document Outline now drops at Drop Location**  
 Previously dragging files or links from the Folder Browser or Document Outline would only drop at the current cursor location. We've fixed the behavior to now drop at the location of the drop in the editor.
@@ -54,6 +54,13 @@ Changed the way that document outline clicks are handled. Single clicks select t
 
 * **Dropping Updates to the Chocolatey Portable Build**  
 As of v5 we're dropping the Chocolatey Portable Build. Portable builds will still be available for download from the Web site. All West Wind distributed installs on package managers will be full installs. The Portable Install is still available for download from Web site download page.
+
+* **Fix: Scrollbar Mouse Drag Stops abruptly when Editor loses Focus**  
+Fix issue where when you were dragging the scrollbar and the cursor moved out of the editor while still dragging, scrolling would abruptly stop. Fix now allows dragging the pointer out and dragging continues as long as you are dragging the mouse.
+
+* **Fix: New Document Focus**  
+Fix regression bug when creating a new document (`ctrl-n`) focus didn't set into the new document. Fixed.
+
 
 ## 4.8
 <small>November 28th, 2026</small>
@@ -69,9 +76,6 @@ Tweaked various rendering issues in the Monaco editor. `[[_TOC_]]` tag rendering
 
 * **Fix: Folder Browser Issue with `\\.\nul` Files**  
 This fix addresses problems in the Folder Browser where `\\.\nul` created created by Claude that would crash the directory lookup. ([#1298](https://github.com/RickStrahl/MarkdownMonster/issues/1298))
-
-* **Fix: New Document Focus**  
-Fix regression bug when creating a new document (`ctrl-n`) focus didn't set into the new document. Fixed.
 
 * **Fix: Fenced Code Block Language Aliases**  
 Fixed another regression where C# language prefixes other than  `csharp` where not highlighting the C# code in the editor. You can now use `cs` and `c#` as before again for fenced code blocks. Note that rendering of the markdown preview was never affected - this was only an issue in the editor.
