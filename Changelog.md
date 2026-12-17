@@ -2,14 +2,16 @@
 
 [![download](https://img.shields.io/badge/download-latest-blue.svg)](https://markdownmonster.west-wind.com/download) [![NuGet](https://img.shields.io/chocolatey/v/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![](https://img.shields.io/chocolatey/dt/MarkdownMonster.svg)](https://chocolatey.org/packages/MarkdownMonster) [![upgrade](https://img.shields.io/badge/v4-upgrade-blue.svg)](https://markdownmonster.west-wind.com/purchase#upgrades)
 
-
 ## 5.0
-<small>pre-release</small>
+<small>beta</small>
 
-<small>*pre-release builds of v5.0 accept v4.x licenses until the RTM version is officially released. v4.0 versions [can upgrade](https://markdownmonster.west-wind.com/purchase#upgrades) for free if purchased on or after December 15th, 2025, or reduced upgrade pricing is available for any previous version licensed users.*</small>
+<small>*pre-release builds of v5.0 accept v4.x licenses until the RTM version is officially released later next month.*</small>
 
 * **Add Support for Multi-Pane Editing**  
 You can now drag tabs into a multiple panes for side by side or vertical stack editing. You can also pull editor panes onto the desktop as a new window. Each new pane can contain multiple tabs. A single preview in the main window is still used to render Markdown for the active document tab. This feature facilitates a common request for having documents open, side by side for comparing and copying  of text between documents.
+
+* **Localization (experimental)**  
+Markdown Monster now is localized for various languages. For now the default remains English and you have to explicitly change the **UI Language** in settings or in the top right control box. Support languages for now include: German, French, Spanish, Portuguese, Hindi, Chinese, Korean. 
 
 * **New Tab Manager for more Efficient Rendering**  
 We've replaced the internal Tab manager for more efficient document activation which results in faster initial start up time and document switching. Also cleaner tabs and smoother tab operations.
@@ -33,7 +35,7 @@ When creating a new, empty table using the Table Editor, the editor now pops up 
 Enabled Right to left support for the editor. You should now be able to use languages that use RTL formats.
 
 * **Improved Spell Checking Display**  
-Spell checking errors now show closer to real time while typing, and you can see all spell checking errors in the document marked in the scrollbar (as yellow ticks). Spellchecking performance is improved providing in turn improved typing speed especially for larger documents. Spell error navigation via keyboard (F7 and Shift-F7) and makes it easy to run through all erro
+Spell checking errors now show closer to real time while typing, and you can see **all** spell checking errors in the document marked in the scrollbar (as yellow ticks). Spellchecking performance is improved via cached markers in turn providing improved typing speed especially for larger documents. Spell error navigation via keyboard (F7 and Shift-F7) and makes it easy to run through all misspelled very quickly now.
 
 * **Collapsible Headers in Document Outline**  
 Each header section in the Document Outline is now collapsible to make it easier to view large documents with many sections. You can also collapse all, and expand all. ([#1295](https://github.com/RickStrahl/MarkdownMonster/issues/1295))
