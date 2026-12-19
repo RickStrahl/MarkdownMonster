@@ -53,11 +53,13 @@ Previously dragging files or links from the Folder Browser or Document Outline w
 * **Changed: Document Outline Selection Handling**  
 Changed the way that document outline clicks are handled. Single clicks select the location as before, but focus is now set into the editor. Double-click selects the editor location as before, but sets focus to the selected Document Outline item to allow keyboard navigation. So: single clicks for editing, double click for keyboard navigation in the Document Outline.
 
+
+* **Clean up up Shutdown Handling with Pending Changes**  
+Clean up shutdown handling when there are pending changes in any open documents. Previously this process started shutting down tabs immediately **before all documents had been saved** prompting when there were changes in a tab. If multiple documents had changes that could result in missing tabs, that then wouldn't restore. Even in the best of shutdown scenarios the visual display showed tabs getting shut down one after another for visual noise and in some cases the appearance of slow shutdown. The updated behavior first prompts for saving each tab that has changes, and either cancels out and activates the tab that was canceled, or accepts and the saves changes or aborts them before closing down MM. This provides a much cleaner UI for multiple changes, and also makes for a faster shutdown that immediately disappears instead of the slow, staggered tab shutdown display.
+
 * **Dropping Updates to the Chocolatey Portable Build**  
 As of v5 we're dropping the Chocolatey Portable Build. Portable builds will still be available for download from the Web site. All West Wind distributed installs on package managers will be full installs. The Portable Install is still available for download from Web site download page.
 
-* **Clean up up Shutdown Handling with Pending Changes**  
-Clean up shutdown handling when there are pending changes which previously start shutting down tabs immediately before **all documents had been saved**. This would result in some unpredictable behaviors in some cases closing documents that should be preserved for a restarted MM session. Flow now changes to **check all documents** for changes first and prompt to save, and only if all documents have no changes (either saved or explicitly aborted). This makes the process cleaner, and also reduces the amount of visual noise during shutdown.
 
 * **Fix: Scrollbar Mouse Drag Stops abruptly when Editor loses Focus**  
 Fix issue where when you were dragging the scrollbar and the cursor moved out of the editor while still dragging, scrolling would abruptly stop. Fix now allows dragging the pointer out and dragging continues as long as you are dragging the mouse.
