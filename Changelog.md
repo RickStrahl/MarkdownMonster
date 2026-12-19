@@ -4,7 +4,7 @@
 
 ## 5.0
 <small>beta</small>
-
+ 
 <small>*pre-release builds of v5.0 accept v4.x licenses until the RTM version is officially released later next month.*</small>
 
 * **Add Support for Multi-Pane Editing**  
@@ -37,14 +37,15 @@ Enabled Right to left support for the editor. You should now be able to use lang
 * **Improved Spell Checking Display**  
 Spell checking errors now show closer to real time while typing, and you can see **all** spell checking errors in the document marked in the scrollbar (as yellow ticks). Spellchecking performance is improved via cached markers in turn providing improved typing speed especially for larger documents. Spell error navigation via keyboard (F7 and Shift-F7) and makes it easy to run through all misspelled very quickly now.
 
+* **Option to disable Auto-Selection for Words**  
+Added an `editor.highlightWordSelection` option in the MM configuration that determines how word highlighting works. By default if you click into a word with the mouse, all matches of that word are highlighted (but not selected) in the document. This is common behavior in many editors and very useful for code, but it can be distracting in a text only editor as there can be many word matches. Now there's an option to disable this feature.
+
+
 * **Collapsible Headers in Document Outline**  
 Each header section in the Document Outline is now collapsible to make it easier to view large documents with many sections. You can also collapse all, and expand all. ([#1295](https://github.com/RickStrahl/MarkdownMonster/issues/1295))
 
 * **Document Outline Context Menu now shows active ID**  
 The document outline now shows the id when using the context menu, so you can at a glance see the generated Id value. This is in addition to the link insertion and copy options on the menu. The ToolTip hovering over the document header item also shows the id and header level.
-
-* **Option to disable Auto-Selection for Words**  
-Added an `editor.highlightWordSelection` option in the MM configuration that determines how word highlighting works. By default if you click into a word with the mouse, all matches of that word are highlighted (but not selected) in the document. This is common behavior in many editors and very useful for code, but it can be distracting in a text only editor as there can be many word matches. Now there's an option to disable this feature.
 
 * **Changed: Drag and Drop from Folder Browser and Document Outline now drops at Drop Location**  
 Previously dragging files or links from the Folder Browser or Document Outline would only drop at the current cursor location. We've fixed the behavior to now drop at the location of the drop in the editor.
@@ -54,6 +55,9 @@ Changed the way that document outline clicks are handled. Single clicks select t
 
 * **Dropping Updates to the Chocolatey Portable Build**  
 As of v5 we're dropping the Chocolatey Portable Build. Portable builds will still be available for download from the Web site. All West Wind distributed installs on package managers will be full installs. The Portable Install is still available for download from Web site download page.
+
+* **Clean up up Shutdown Handling with Pending Changes**  
+Clean up shutdown handling when there are pending changes which previously start shutting down tabs immediately before **all documents had been saved**. This would result in some unpredictable behaviors in some cases closing documents that should be preserved for a restarted MM session. Flow now changes to **check all documents** for changes first and prompt to save, and only if all documents have no changes (either saved or explicitly aborted). This makes the process cleaner, and also reduces the amount of visual noise during shutdown.
 
 * **Fix: Scrollbar Mouse Drag Stops abruptly when Editor loses Focus**  
 Fix issue where when you were dragging the scrollbar and the cursor moved out of the editor while still dragging, scrolling would abruptly stop. Fix now allows dragging the pointer out and dragging continues as long as you are dragging the mouse.
